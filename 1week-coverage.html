@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One week
    — 
-  Activity since 2026-11-21</title>
+  Activity since 2026-11-22</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,13 +208,13 @@
 
 <h1>One week
    — 
-  Activity since 2026-11-21</h1>
+  Activity since 2026-11-22</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-11-21T12%3A43%3A50&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-11-22T12%3A58%3A40&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
@@ -227,22 +227,6 @@
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>To highlight soft keywords like match, case, type and lazy, the HTML report parsed each file&#39;s source again. It...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2408"><span class="octicons" title="draft pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon draft pull"></span></span><b>Fix stale contexts in incremental HTML reports</b> #2408</a>
-              [svobsl]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Problem
-With [html] show_contexts = true, an existing HTML page could be reused after contexts changed, leaving...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2386"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: a failed call in the C tracer records nothing #2385</b> #2386</a>
-              [namanraii]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2385.
-CTracer_handle_call pushes a data stack slot and then fills it in. If anything failed after the push...</p></li>
           <li class="">
 
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2409"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: an empty data file makes an empty lcov file</b> #2409</a>
@@ -342,19 +326,320 @@ str.splitlines(). LCOV uses the resulting list...</p><ul class="comments">
 With the sysmon core, SysMonitor.code_objects keeps every code object that starts, including ones...</p></li>
           <li class="">
 
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2376"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>perf: hash arc data in one call when saving</b> #2376</a>
+              [patrick-immometrica]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>add_arcs updates the data file hash with the arc set, and Hasher.update walks it one tuple and one int at a time....</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2376#issuecomment-7241240687" title="11-28 15:09">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>nedbat</b>: Do you have any measurements for the performance improvement for real-world operations...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2376#issuecomment-7241311315" title="11-28 15:14">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>nedbat</b>: There are also some merge conflicts, can you take a look at them?</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2137"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>standard library `test_threading.py` hangs with 7.12.1b1 and newer when $COVERAGE_PROCESS_START is defined with &#39;concurrency=greenlet&#39; (or no concurrency at all) and a sitecustomize.py that calls `coverage.process_startup()` is first on the $PYTHONPATH</b> #2137</a>
+              [jamadden]
+
+              <span class="label" style="--label-r:255;--label-g:119;--label-b:136;--label-h:352;--label-s:100;--label-l:73;">bug</span>
+                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Describe the bug
+gevent&#39;s CI started hanging when running coverage on the standard library test_threading.py test...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2137#issuecomment-7242198561" title="11-28 16:22">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>driftwright</b>: I looked into this and I think I found the cause. Since 7.12.1b1 the a1_coverage.pth file starts...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2137#issuecomment-7246434925" title="11-28 22:00">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>nedbat</b>: and a sitecustomize.py file that calls coverage.process_startup()
+
+Why do you have that? That...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
               [itisrmk]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>Fixes #2421.
-The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p></li>
+The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#pullrequestreview-6102229287" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: The fix in coverage/sysmon.py looks clean — skipping code_infos/code_objects for untraced code...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2317"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t deadlock or re-enter on SIGTERM</b> #2317</a>
+              [Dmao233]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2310.
+With [run] sigterm = true, Coverage._on_sigterm runs between bytecodes of the interrupted thread,...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2317#pullrequestreview-6102229362" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: The _on_sigterm re-entrancy guard (_sigterm_handling + SIG_IGN in try/finally) looks solid for...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#pullrequestreview-6102229471" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: This looks like a clean fix for the cross-thread tracer-sharing crash in Collector.resume(). A...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2304"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix sysmon async-for unwind false positive line coverage</b> #2304</a>
+              [qinpei-dev]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2303
+Root cause
+When an exception unwound out of an async for loop, sys.monitoring emitted a BRANCH_RIGHT...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2304#pullrequestreview-6102229543" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: A few concerns with this approach compared to #2319:
+
+Drops real branch arcs on already-seen...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2319"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>sysmon: don&#39;t record branch arcs to lines that never execute</b> #2319</a>
+              [shashb27]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2303.
+The problem
+With the sysmon core and branch measurement on Python 3.14, an async for loop that ends...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2319#pullrequestreview-6102230447" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: This approach is noticeably cleaner than #2304 — avoiding global PY_UNWIND avoids overhead on...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2379"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Prevent spurious SysMonitor arcs after exceptions</b> #2379</a>
+              [homm]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Problem
+SysMonitor remembers the last line seen for each code object so it can record sequential arcs. A normal...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2379#pullrequestreview-6102230536" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: Two concerns with using global PY_UNWIND to clear code_info.last_line:
+
+Performance impact of...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2373"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: html report needs to notice when only contexts change</b> #2373</a>
+              [patrick-immometrica]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Closes #2372.
+When show_contexts is on, the per-file hash used for incremental HTML now includes the file&#39;s...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2373#pullrequestreview-6102230616" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: This looks clean and ready to go:
+
+Hasher.update() sorts dict keys deterministically, and...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2408"><span class="octicons" title="draft pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon draft pull"></span></span><b>Fix stale contexts in incremental HTML reports</b> #2408</a>
+              [svobsl]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Problem
+With [html] show_contexts = true, an existing HTML page could be reused after contexts changed, leaving...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2408#pullrequestreview-6102230691" title="11-29 09:14">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: Note that #2373 is already open (non-draft, CI green) with the same fix for #2372, plus a test...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2423"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: resolve source_pkgs without importing parents or mutating sys.modules</b> #2423</a>
+              [KRRT7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2189 and fixes #2247.
+Root cause
+file_and_path_for_module() called importlib.util.find_spec(modulename),...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2391"><span class="octicons" title="draft pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon draft pull"></span></span><b>fix: follow greenlet switches so lines aren&#39;t recorded in the wrong file</b> #2391</a>
+              [KRRT7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>With greenlet-based concurrency, switching into a greenlet resumes its frame without a call event....</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2424"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: rebind functions in isolate_module so os.path stays isolated</b> #2424</a>
+              [KRRT7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2099.
+Root cause
+isolate_module(os) copied attributes onto ModuleType copies and recursively isolated...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2386"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: a failed call in the C tracer records nothing #2385</b> #2386</a>
+              [namanraii]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2385.
+CTracer_handle_call pushes a data stack slot and then fills it in. If anything failed after the push...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2386#pullrequestreview-6101535551" title="11-29 05:12">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>KRRT7</b>: Thanks for picking this up. I built it on 3.12, and the new test fails on main with the (3, -10)...</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2386#discussion_r4730139456" title="11-29 05:12">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: Not needed if the slot is reset right after the push (next suggestion):
+  
+    
+      
+       ...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2386#discussion_r4730139467" title="11-29 05:12">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: Reset the slot here, so any error below leaves nothing stale. This also covers started_context...</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2386#discussion_r4730160798" title="11-29 05:21">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>namanraii</b>: Thanks @KRRT7, that is much cleaner. I applied your three suggestions in 76eebce and also...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2386#discussion_r4731344386" title="11-29 12:18">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>nedbat</b>: The contributing docs explain how to run the tests so that you don&#39;t get environmental failures.</a></p>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2386#discussion_r4730139477" title="11-29 05:12">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: With the reset after the push, the error path doesn&#39;t need its own cleanup:
+  
+    
+      
+     ...</a></p>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-11-28 12:43 by
+  created at 2026-11-29 12:58 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
