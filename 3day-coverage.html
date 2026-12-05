@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>Three days
    — 
-  Activity since 2026-12-01</title>
+  Activity since 2026-12-02</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,43 +208,18 @@
 
 <h1>Three days
    — 
-  Activity since 2026-12-01</h1>
+  Activity since 2026-12-02</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-01T04%3A59%3A35&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-02T12%3A58%3A05&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2428"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: report a config file that isn&#39;t valid UTF-8 as a config error</b> #2428</a>
-              [phatstraws]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>coverage run reads setup.cfg, tox.ini and pyproject.toml even when there&#39;s no .coveragerc. If one of them isn&#39;t...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2429"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>docs: add the openSUSE command for the C extension</b> #2429</a>
-              [Avinesh]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>The install page lists the packages needed for the C extension for apt-get
-and yum. Add the zypper line for SLES and...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2429#issuecomment-7329224932" title="12-01 23:20">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>nedbat</b>: Have you needed to use that command to install coverage properly? Maybe these instructions...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2137"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>standard library `test_threading.py` hangs with 7.12.1b1 and newer when $COVERAGE_PROCESS_START is defined with &#39;concurrency=greenlet&#39; (or no concurrency at all) and a sitecustomize.py that calls `coverage.process_startup()` is first on the $PYTHONPATH</b> #2137</a>
@@ -281,13 +256,48 @@ When a RecursionError hits while PyTracer is active, CPython can clear the trace
               </p><p>Summary
 Fixes #2112.
 The default ... exclusion is meant to drop a line that is only an ellipsis, and a function...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2432"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>perf: find third-party paths once when starting</b> #2432</a>
+              [g4lb]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>InOrOut.__init__ finds the third-party paths two times. set_matchers_depending_on_syspath() replaces the first...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
+              [itisrmk]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2421.
+The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#issuecomment-7428121197" title="12-05 00:19">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>itisrmk</b>: @KRRT7 On your first point: tests/test_sysmon.py is now 100% covered. The remaining Combine...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2433"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix a switch_context() deadlock when the GC runs measured code while data_lock is held</b> #2433</a>
+              [FullStraing]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Closes #2348.
+Problem
+Coverage.switch_context() can deadlock on the calling thread. The collector&#39;s
+data_lock was a...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-04 04:59 by
+  created at 2026-12-05 12:58 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.

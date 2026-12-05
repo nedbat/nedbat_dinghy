@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One day
    — 
-  Activity since 2026-12-03</title>
+  Activity since 2026-12-04</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,61 +208,60 @@
 
 <h1>One day
    — 
-  Activity since 2026-12-03</h1>
+  Activity since 2026-12-04</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-03T04%3A59%3A35&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-04T12%3A58%3A05&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="open">
+          <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/issues/2137"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>standard library `test_threading.py` hangs with 7.12.1b1 and newer when $COVERAGE_PROCESS_START is defined with &#39;concurrency=greenlet&#39; (or no concurrency at all) and a sitecustomize.py that calls `coverage.process_startup()` is first on the $PYTHONPATH</b> #2137</a>
-              [jamadden]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2432"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>perf: find third-party paths once when starting</b> #2432</a>
+              [g4lb]
 
-              <span class="label" style="--label-r:255;--label-g:119;--label-b:136;--label-h:352;--label-s:100;--label-l:73;">bug</span>
-                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Describe the bug
-gevent&#39;s CI started hanging when running coverage on the standard library test_threading.py test...</p><ul class="comments">
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>InOrOut.__init__ finds the third-party paths two times. set_matchers_depending_on_syspath() replaces the first...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
+              [itisrmk]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2421.
+The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
                   <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2137#issuecomment-7377028036" title="12-03 11:40">
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#issuecomment-7428121197" title="12-05 00:19">
                         
                           <span class="octicon comment" title="comment"></span>
                         
-                        <b>driftwright</b>: The sitecustomize is the pre-pth way to measure subprocesses. That&#39;s what gevent&#39;s testrunner...</a></p>
+                        <b>itisrmk</b>: @KRRT7 On your first point: tests/test_sysmon.py is now 100% covered. The remaining Combine...</a></p>
                       
                     </li>
                   </ul>
               </li>
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2431"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: mention RecursionError in PyTracer&#39;s trace-changed warning</b> #2431</a>
-              [ronavkarumsi04]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2433"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix a switch_context() deadlock when the GC runs measured code while data_lock is held</b> #2433</a>
+              [FullStraing]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Related to #1982.
-When a RecursionError hits while PyTracer is active, CPython can clear the trace function before...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2329"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Don&#39;t exclude a statement because of ... inside a string</b> #2329</a>
-              [Kayvan-Zahiri]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Summary
-Fixes #2112.
-The default ... exclusion is meant to drop a line that is only an ellipsis, and a function...</p></li>
+              </p><p>Closes #2348.
+Problem
+Coverage.switch_context() can deadlock on the calling thread. The collector&#39;s
+data_lock was a...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-04 04:59 by
+  created at 2026-12-05 12:58 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
