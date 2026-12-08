@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>Three days
    — 
-  Activity since 2026-12-04</title>
+  Activity since 2026-12-05</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,53 +208,18 @@
 
 <h1>Three days
    — 
-  Activity since 2026-12-04</h1>
+  Activity since 2026-12-05</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-04T14%3A44%3A03&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-05T15%3A12%3A44&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2432"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>perf: find third-party paths once when starting</b> #2432</a>
-              [g4lb]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>InOrOut.__init__ finds the third-party paths two times. set_matchers_depending_on_syspath() replaces the first...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
-              [itisrmk]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2421.
-The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#issuecomment-7428121197" title="12-05 00:19">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>itisrmk</b>: @KRRT7 On your first point: tests/test_sysmon.py is now 100% covered. The remaining Combine...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2433"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix a switch_context() deadlock when the GC runs measured code while data_lock is held</b> #2433</a>
-              [FullStraing]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Closes #2348.
-Problem
-Coverage.switch_context() can deadlock on the calling thread. The collector&#39;s
-data_lock was a...</p></li>
           <li class="">
 
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
@@ -280,13 +245,6 @@ data_lock was a...</p></li>
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>Describe the bug
 With the sysmon core, a Python signal handler can deadlock the process against...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2438"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: allow patch=subprocess via set_option without a config file</b> #2438</a>
-              [TranHoaiPhu]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>_patch_subprocess in coverage/patch.py still asserted config.config_file is not None, left over from before...</p></li>
           <li class="">
 
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2439"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: validate TOML section tables, string options, and numeric types</b> #2439</a>
@@ -321,18 +279,44 @@ With the sysmon core, a Python signal handler can deadlock the process against..
               </li>
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2440"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Add Diff Audit workflow to catch weakened assertions in PRs</b> #2440</a>
-              [haiwei971-ui]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2438"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: allow patch=subprocess via set_option without a config file</b> #2438</a>
+              [TranHoaiPhu]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Adds a report-only Diff Audit workflow. ai-diff-audit is a read-only Git diff auditor with zero dependencies: it...</p></li>
+              </p><p>_patch_subprocess in coverage/patch.py still asserted config.config_file is not None, left over from before...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2415"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix LCOV checksums for Python strings containing Unicode line separators</b> #2415</a>
+              [pcbeingused33]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>A literal U+2028 inside a Python string counts as a line break for
+str.splitlines(). LCOV uses the resulting list...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2415#issuecomment-7491281617" title="12-07 18:01">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>pcbeingused33</b>: Hi @nedbat, I&#39;ve addressed the review feedback above. Could you take another look when you have...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2441"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t deadlock when a signal handler re-enters SysMonitor #2437</b> #2441</a>
+              [gaogaotiantian]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2437.
+SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode. A Python signal...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-07 14:44 by
+  created at 2026-12-08 15:12 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
