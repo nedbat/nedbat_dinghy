@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>Three days
    — 
-  Activity since 2026-12-05</title>
+  Activity since 2026-12-06</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,35 +208,18 @@
 
 <h1>Three days
    — 
-  Activity since 2026-12-05</h1>
+  Activity since 2026-12-06</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-05T15%3A12%3A44&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-06T17%3A40%3A39&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
-              [Vaibhavtripathi7]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7465180524" title="12-06 21:22">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>agammann</b>: Retested the paused-worker line-coverage case on 3b2ba8d (Linux, CPython 3.14.7). In 5/5 runs...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2437"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>sysmon: a Python signal handler in measured code can deadlock the process inside SysMonitor.start() or stop()</b> #2437</a>
@@ -310,13 +293,20 @@ str.splitlines(). LCOV uses the resulting list...</p><ul class="comments">
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>Fixes #2437.
 SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode. A Python signal...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2442"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Preserve existing reports when generation fails</b> #2442</a>
+              [JOEL-JOSEPH-KB]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>If JSON, XML, or LCOV report generation raises, such as when the current run has no data, the shared reporter can...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-08 15:12 by
+  created at 2026-12-09 17:40 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
