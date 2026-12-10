@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One week
    — 
-  Activity since 2026-12-02</title>
+  Activity since 2026-12-03</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,45 +208,18 @@
 
 <h1>One week
    — 
-  Activity since 2026-12-02</h1>
+  Activity since 2026-12-03</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-02T17%3A40%3A39&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-03T19%3A16%3A50&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="open">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/issues/2137"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>standard library `test_threading.py` hangs with 7.12.1b1 and newer when $COVERAGE_PROCESS_START is defined with &#39;concurrency=greenlet&#39; (or no concurrency at all) and a sitecustomize.py that calls `coverage.process_startup()` is first on the $PYTHONPATH</b> #2137</a>
-              [jamadden]
-
-              <span class="label" style="--label-r:255;--label-g:119;--label-b:136;--label-h:352;--label-s:100;--label-l:73;">bug</span>
-                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Describe the bug
-gevent&#39;s CI started hanging when running coverage on the standard library test_threading.py test...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2137#issuecomment-7377028036" title="12-03 11:40">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>driftwright</b>: The sitecustomize is the pre-pth way to measure subprocesses. That&#39;s what gevent&#39;s testrunner...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2431"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: mention RecursionError in PyTracer&#39;s trace-changed warning</b> #2431</a>
-              [ronavkarumsi04]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Related to #1982.
-When a RecursionError hits while PyTracer is active, CPython can clear the trace function before...</p></li>
           <li class="">
 
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2329"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Don&#39;t exclude a statement because of ... inside a string</b> #2329</a>
@@ -291,23 +264,6 @@ The sysmon core keeps strong references to code objects to preserve their identi
 Problem
 Coverage.switch_context() can deadlock on the calling thread. The collector&#39;s
 data_lock was a...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
-              [Vaibhavtripathi7]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7465180524" title="12-06 21:22">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>agammann</b>: Retested the paused-worker line-coverage case on 3b2ba8d (Linux, CPython 3.14.7). In 5/5 runs...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2437"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>sysmon: a Python signal handler in measured code can deadlock the process inside SysMonitor.start() or stop()</b> #2437</a>
@@ -388,13 +344,86 @@ SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>If JSON, XML, or LCOV report generation raises, such as when the current run has no data, the shared reporter can...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2443"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: close in-memory data for a report-only Coverage</b> #2443</a>
+              [chengww5217]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2251.
+Problem
+Coverage registers its atexit cleanup only in _init_for_start(), which is reachable only...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2443#issuecomment-7562701798" title="12-09 19:10">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>chengww5217</b>: The latest run is green except for three macOS jobs (3.15, 3.16t, pypy-3.11), which were...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7465180524" title="12-06 21:22">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>agammann</b>: Retested the paused-worker line-coverage case on 3b2ba8d (Linux, CPython 3.14.7). In 5/5 runs...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7584717674" title="12-10 11:38">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>Vaibhavtripathi7</b>: @agammann @KRRT7 thanks for both reviews, and sorry for the slow reply.
+The paused-worker case...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2444"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>A thread that runs while a nested Coverage is active stops being measured</b> #2444</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Describe the bug
+A thread that executes a line while a nested Coverage object is active stops
+being measured for the...</p></li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2179"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Option to show missed code lines</b> #2179</a>
+              [GergelyKalmar]
+
+              <span class="label" style="--label-r:162;--label-g:238;--label-b:239;--label-h:180;--label-s:70;--label-l:78;">enhancement</span>
+                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Is your feature request related to a problem? Please describe.
+We&#39;re using pytest-cov, and the current coverage...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2179#issuecomment-7590264708" title="12-10 15:00">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>MFayizE</b>: I&#39;d like to work on this, if the design below sounds right. First, answers to your three...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-09 17:40 by
+  created at 2026-12-10 19:16 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.

@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One day
    — 
-  Activity since 2026-12-08</title>
+  Activity since 2026-12-09</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,13 +208,13 @@
 
 <h1>One day
    — 
-  Activity since 2026-12-08</h1>
+  Activity since 2026-12-09</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-08T17%3A40%3A39&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-09T19%3A16%3A50&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
@@ -222,18 +222,57 @@
         <ul class="entries">
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2442"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Preserve existing reports when generation fails</b> #2442</a>
-              [JOEL-JOSEPH-KB]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
+              [Vaibhavtripathi7]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>If JSON, XML, or LCOV report generation raises, such as when the current run has no data, the shared reporter can...</p></li>
+              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7584717674" title="12-10 11:38">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>Vaibhavtripathi7</b>: @agammann @KRRT7 thanks for both reviews, and sorry for the slow reply.
+The paused-worker case...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2444"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>A thread that runs while a nested Coverage is active stops being measured</b> #2444</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Describe the bug
+A thread that executes a line while a nested Coverage object is active stops
+being measured for the...</p></li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2179"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Option to show missed code lines</b> #2179</a>
+              [GergelyKalmar]
+
+              <span class="label" style="--label-r:162;--label-g:238;--label-b:239;--label-h:180;--label-s:70;--label-l:78;">enhancement</span>
+                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Is your feature request related to a problem? Please describe.
+We&#39;re using pytest-cov, and the current coverage...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2179#issuecomment-7590264708" title="12-10 15:00">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>MFayizE</b>: I&#39;d like to work on this, if the design below sounds right. First, answers to your three...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-09 17:40 by
+  created at 2026-12-10 19:16 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
