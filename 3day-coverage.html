@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>Three days
    — 
-  Activity since 2026-12-07</title>
+  Activity since 2026-12-08</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,26 +208,18 @@
 
 <h1>Three days
    — 
-  Activity since 2026-12-07</h1>
+  Activity since 2026-12-08</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-07T19%3A16%3A50&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-08T20%3A30%3A33&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2441"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t deadlock when a signal handler re-enters SysMonitor #2437</b> #2441</a>
-              [gaogaotiantian]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2437.
-SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode. A Python signal...</p></li>
           <li class="">
 
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2442"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Preserve existing reports when generation fails</b> #2442</a>
@@ -250,24 +242,6 @@ Coverage registers its atexit cleanup only in _init_for_start(), which is reacha
                           <span class="octicon comment" title="comment"></span>
                         
                         <b>chengww5217</b>: The latest run is green except for three macOS jobs (3.15, 3.16t, pypy-3.11), which were...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
-              [Vaibhavtripathi7]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7584717674" title="12-10 11:38">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>Vaibhavtripathi7</b>: @agammann @KRRT7 thanks for both reviews, and sorry for the slow reply.
-The paused-worker case...</a></p>
                       
                     </li>
                   </ul>
@@ -300,13 +274,59 @@ We&#39;re using pytest-cov, and the current coverage...</p><ul class="comments">
                     </li>
                   </ul>
               </li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2096"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Color blind support for html report</b> #2096</a>
+              [trajano]
+
+              <span class="label" style="--label-r:162;--label-g:238;--label-b:239;--label-h:180;--label-s:70;--label-l:78;">enhancement</span>
+                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Is your feature request related to a problem? Please describe.
+Can you make the color of the processed ones &#34;blue&#34;...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2096#issuecomment-7602094439" title="12-10 22:08">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>dsmolchanov</b>: I tested the extra stylesheet approach on 7.18.0 and current main (5805676). This example makes...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7584717674" title="12-10 11:38">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>Vaibhavtripathi7</b>: @agammann @KRRT7 thanks for both reviews, and sorry for the slow reply.
+The paused-worker case...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#pullrequestreview-6291617735" title="12-11 01:57">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>agammann</b>: Thanks for checking both tracers and filing #2444, @Vaibhavtripathi7. On 3b2ba8d with Linux and...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-10 19:16 by
+  created at 2026-12-11 20:30 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
