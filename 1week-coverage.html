@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One week
    — 
-  Activity since 2026-12-04</title>
+  Activity since 2026-12-05</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,46 +208,18 @@
 
 <h1>One week
    — 
-  Activity since 2026-12-04</h1>
+  Activity since 2026-12-05</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-04T20%3A30%3A33&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-05T19%3A19%3A20&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
-              [itisrmk]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2421.
-The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#issuecomment-7428121197" title="12-05 00:19">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>itisrmk</b>: @KRRT7 On your first point: tests/test_sysmon.py is now 100% covered. The remaining Combine...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2433"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix a switch_context() deadlock when the GC runs measured code while data_lock is held</b> #2433</a>
-              [FullStraing]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Closes #2348.
-Problem
-Coverage.switch_context() can deadlock on the calling thread. The collector&#39;s
-data_lock was a...</p></li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2437"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>sysmon: a Python signal handler in measured code can deadlock the process inside SysMonitor.start() or stop()</b> #2437</a>
@@ -328,25 +300,6 @@ SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>If JSON, XML, or LCOV report generation raises, such as when the current run has no data, the shared reporter can...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2443"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: close in-memory data for a report-only Coverage</b> #2443</a>
-              [chengww5217]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2251.
-Problem
-Coverage registers its atexit cleanup only in _init_for_start(), which is reachable only...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2443#issuecomment-7562701798" title="12-09 19:10">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>chengww5217</b>: The latest run is green except for three macOS jobs (3.15, 3.16t, pypy-3.11), which were...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2444"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>A thread that runs while a nested Coverage is active stops being measured</b> #2444</a>
@@ -429,13 +382,21 @@ The paused-worker case...</a></p>
                     </li>
                   </ul>
               </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2447"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: close in-memory data for a report-only Coverage</b> #2447</a>
+              [chengww5217]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Supersedes #2443, which was closed and can&#39;t be reopened after a force-push. The code change is identical.
+Fixes...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-11 20:30 by
+  created at 2026-12-12 19:19 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
