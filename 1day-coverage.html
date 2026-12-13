@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One day
    — 
-  Activity since 2026-12-11</title>
+  Activity since 2026-12-12</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,13 +208,13 @@
 
 <h1>One day
    — 
-  Activity since 2026-12-11</h1>
+  Activity since 2026-12-12</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-11T19%3A19%3A20&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-12T18%3A52%3A28&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
@@ -222,19 +222,194 @@
         <ul class="entries">
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2447"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: close in-memory data for a report-only Coverage</b> #2447</a>
-              [chengww5217]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2423"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: resolve source_pkgs without importing parents or mutating sys.modules</b> #2423</a>
+              [KRRT7]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Supersedes #2443, which was closed and can&#39;t be reopened after a force-push. The code change is identical.
-Fixes...</p></li>
+              </p><p>Fixes #2189 and fixes #2247.
+Root cause
+file_and_path_for_module() called importlib.util.find_spec(modulename),...</p></li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2348"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Deadlock in `switch_context()` when the GC runs measured code while `_clear_data` holds `data_lock`</b> #2348</a>
+              [Polandia94]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Describe the bug
+Coverage.switch_context() can deadlock on the thread that calls it.
+Collector._clear_data() holds...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2348#issuecomment-7670239184" title="12-13 10:04">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: This looks fixed on main, and released in 7.17.4. #2397 (for #2384) changed flush_data() to work...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2433"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix a switch_context() deadlock when the GC runs measured code while data_lock is held</b> #2433</a>
+              [FullStraing]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Closes #2348.
+Problem
+Coverage.switch_context() can deadlock on the calling thread. The collector&#39;s
+data_lock was a...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2433#issuecomment-7670239469" title="12-13 10:04">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: FYI, I think #2348 is already fixed on main (released in 7.17.4): #2397 removed the lock from...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2352"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t share a tracer between threads after a nested Coverage stops</b> #2352</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Collector.resume() calls start() on every tracer from the current thread, and start() always installed the tracer on...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2352#issuecomment-7670282341" title="12-13 10:08">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: Rechecked at 3b2ba8d: both of my notes are addressed (scriv fragment, and the C tracer now...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2441"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t deadlock when a signal handler re-enters SysMonitor #2437</b> #2441</a>
+              [gaogaotiantian]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2437.
+SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode. A Python signal...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2441#issuecomment-7670325448" title="12-13 10:11">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: I checked this on CPython 3.14 (macOS). Both SignalHandlerTest cases hang on main until the 10s...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2251"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>`ResourceWarning: unclosed database` still reproduces with `[paths]` config — a `Coverage` that only reports never registers its `atexit` cleanup</b> #2251</a>
+              [spacecoffin]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Describe the bug
+The minimal reproducer from #2017 still fails on coverage 7.15.2. That issue was closed as
+fixed in...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2251#issuecomment-7670342823" title="12-13 10:12">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: For whoever reviews this: #2252 (open since August) and #2447 make the same change. Both...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2378"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>perf: only lock the C tracer&#39;s data to add a new file</b> #2378</a>
+              [KRRT7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>CTracer_handle_call took the data lock on every call into a measured file, only to look up that file&#39;s data set. The...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2250"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Prevent sys.modules cleanup during concurrent imports</b> #2250</a>
+              [itscloud0]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Summary
+Prevent sys_modules_saved() from removing a module while another thread is still importing it. The context...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2250#issuecomment-7670201997" title="12-13 10:40">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: #2423 takes a different route: it resolves source_pkgs by walking sys.meta_path without...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2319"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>sysmon: don&#39;t record branch arcs to lines that never execute</b> #2319</a>
+              [shashb27]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2303.
+The problem
+With the sysmon core and branch measurement on Python 3.14, an async for loop that ends...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2319#issuecomment-7670336064" title="12-13 10:40">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: On the red &#34;Combine coverage data&#34;: every other check in that job passes, including 100% on the...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
+              [itisrmk]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2421.
+The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#issuecomment-7670336399" title="12-13 10:40">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: On the red &#34;Combine coverage data&#34;: every other check in that job passes, including 100% on the...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2444"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>A thread that runs while a nested Coverage is active stops being measured</b> #2444</a>
+              [Vaibhavtripathi7]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Describe the bug
+A thread that executes a line while a nested Coverage object is active stops
+being measured for the...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2444#issuecomment-7670606572" title="12-13 11:04">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>KRRT7</b>: I have a fix for this on top of #2352: KRRT7/coveragepy@3b2ba8d...fix/2444-pause-other-threads....</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-12 19:19 by
+  created at 2026-12-13 18:52 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
