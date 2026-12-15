@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One week
    — 
-  Activity since 2026-12-06</title>
+  Activity since 2026-12-08</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,7 +208,7 @@
 
 <h1>One week
    — 
-  Activity since 2026-12-06</h1>
+  Activity since 2026-12-08</h1>
 
 
   <p class="navslugs">»
@@ -217,7 +217,7 @@
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="docs-items"><a href="https://github.com/search?q=repo%3Apython%2Fcpython+label%3Adocs+-author%3Amiss-islington+updated%3A%3E2026-12-06T22%3A35%3A26&amp;type=issues">Docs items</a></span>
+      <p><span class="reponame" id="docs-items"><a href="https://github.com/search?q=repo%3Apython%2Fcpython+label%3Adocs+-author%3Amiss-islington+updated%3A%3E2026-12-08T03%3A11%3A58&amp;type=issues">Docs items</a></span>
       search items
       
         <a class="totop" href="#top">[back to top]</a>
@@ -225,160 +225,6 @@
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/python/cpython/pull/163271"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Update functions.rst with info from `hash()`&#39;s doc</b> #163271</a>
-              [StyXman]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip issue</span>
-                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>The reference for hash() does not include the fact that it&#39;s not stable between processes; this is only mentioned in...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163271#issuecomment-7479874890" title="12-07 10:59">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: I don&#39;t think we need a &#34;note&#34; within a large box so I think this can be part of the paragraph...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163271#issuecomment-7479891134" title="12-07 11:00">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: In addition, we say &#34;Numeric values that compare equal have the same hash value&#34; so this is...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163271#issuecomment-7480017066" title="12-07 11:05">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>StyXman</b>: values can be the same even across multiple processes if you reuse the same hash seed
-
-so,...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163271#issuecomment-7480681961" title="12-07 11:32">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: Honestly.. I&#39;m not sure. I like the fact that we are &#34;vague&#34; enough but I understand that it may...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163271#issuecomment-7480699244" title="12-07 11:33">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: What I would find a bit confusing as a reader is the sentence just before saying &#34;Numeric values...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163271#issuecomment-7481531392" title="12-07 12:08">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>encukou</b>: (Well, numeric values don&#39;t use PYTHONHASHSEED at all but, that&#39;s a CPython implementation...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/python/cpython/pull/163267"><span class="octicons" title="newly created; newly merged; merged pull request"><span class="octicon star"></span><span class="octicon check"></span><span class="octicon merged pull"></span></span><b>gh-90072: Clarify execution of basic `multiprocessing.Pool` example</b> #163267</a>
-              [SemTiOne]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>Point readers to the existing note about interactive interpreters after the introductory Pool example.
-
-
-Issue: gh-90072</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163267#discussion_r4824711260" title="12-07 11:36">
-                        
-                            <span class="octicon eye" title="reviewed"></span>
-                          
-                        
-                        <b>picnixz</b>: I don&#39;t think we need this kind of detail. We can just say in the example&#39;s sentence &#34;(this...</a></p>
-                      
-                        <ul class="thread_comment"><li>
-                      <p><a href="https://github.com/python/cpython/pull/163267#discussion_r4826222280" title="12-07 13:46">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>SemTiOne</b>: Yeah I think that&#39;s better. I&#39;ll make that change.</a></p>
-                      
-                    </li>
-                  </ul>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163267#discussion_r4826359546" title="12-07 13:57">
-                        
-                            <span class="octicon eye" title="reviewed"></span>
-                          
-                        
-                        <b>picnixz</b>: Let&#39;s actually amend the entire paragraph. We say
-
-The following
-example demonstrates the common...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163267#pullrequestreview-6223529950" title="12-07 14:55">
-                        <span class="octicon checkcircle" title="reviewed, approved"></span>
-                          
-                        
-                        <b>picnixz</b></a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="open">
-
-              <p><a href="https://github.com/python/cpython/issues/162589"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Document importlib.metadata.Distribution.at()</b> #162589</a>
-              [JadenV15]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:0;--label-g:82;--label-b:204;--label-h:215;--label-s:100;--label-l:40;">topic-importlib</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>Documentation...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/python/cpython/pull/163290"><span class="octicons" title="newly created; newly closed; closed pull request"><span class="octicon star"></span><span class="octicon x"></span><span class="octicon closed pull"></span></span><b>gh-162589: Document importlib.metadata.Distribution.at()</b> #163290</a>
-              [mdayan8]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>The Distribution.at() static method is listed in the Distribution class documentation but only shares a one-line...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163290#issuecomment-7494579539" title="12-07 20:07">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: A PR already exists for the issue.</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="open">
-
-              <p><a href="https://github.com/python/cpython/issues/116059"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Mention that `multiprocessing.connection.Connection.send` (and friends) can block</b> #116059</a>
-              [pohlt]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:0;--label-g:82;--label-b:204;--label-h:215;--label-s:100;--label-l:40;">topic-multiprocessing</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>The documentation for multiprocessing.connection.Connection.send doesn&#39;t mention that the call might block even for...</p></li>
           <li class="">
 
               <p><a href="https://github.com/python/cpython/pull/136279"><span class="octicons" title="merged pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon merged pull"></span></span><b>gh-136250: Document that int to str conversion can slightly exceed the digit limit</b> #136279</a>
@@ -395,7 +241,7 @@ example demonstrates the common...</a></p>
 📚 Documentation preview 📚: https://cpython-previews--136279.org.readthedocs.build/</p></li>
           <li class="">
 
-              <p><a href="https://github.com/python/cpython/pull/163304"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-116059: Document that `Connection.send` and related methods can block</b> #163304</a>
+              <p><a href="https://github.com/python/cpython/pull/163304"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-116059: Document that `Connection.send` and related methods can block</b> #163304</a>
               [SemTiOne]
 
               <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
@@ -1006,17 +852,7 @@ A few functions in the inspect docs show a parameter name that differs from the 
                 <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
                 &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
               </p><p>This updates the pathlib.PurePath.with_segments() documentation to describe
-the Python 3.14 behavior added in...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/153394#issuecomment-7480011311" title="12-07 11:05">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>dimaqq</b>: @barneygale whom can I poke to review?</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
+the Python 3.14 behavior added in...</p></li>
           <li class="closed">
 
               <p><a href="https://github.com/python/cpython/issues/163394"><span class="octicons" title="newly created; newly closed; closed issue"><span class="octicon star"></span><span class="octicon check"></span><span class="octicon wontdo issue"></span></span><b>io module not indexed well by search engine</b> #163394</a>
@@ -2191,29 +2027,6 @@ To be direct,...</a></p>
                     </li>
                   </ul>
               </li>
-          <li class="">
-
-              <p><a href="https://github.com/python/cpython/pull/163626"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-163569: Document bt alias for where in pdb docs</b> #163626</a>
-              [phalberg]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>Summary
-Adds the bt alias for where within the docs, as it previously seemed not to be present within the docs.
-For...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/cpython/pull/163626#discussion_r4905890567" title="12-13 19:45">
-                        
-                            <span class="octicon eye" title="reviewed"></span>
-                          
-                        
-                        <b>phalberg</b>: This format (i.e using |) seems to be present within the longlist docs, but at the same time run...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="open">
 
               <p><a href="https://github.com/python/cpython/issues/163569"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>bt seems to be a valid alias for where but is not documented</b> #163569</a>
@@ -2262,25 +2075,6 @@ Yeah that...</a></p>
                     </li>
                   </ul>
               </li>
-          <li class="">
-
-              <p><a href="https://github.com/python/cpython/pull/163627"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Improve argparse tutorial examples and wording</b> #163627</a>
-              [hugovk]
-
-              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip issue</span>
-                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting core review</span>
-                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
-                <span class="label" style="--label-r:194;--label-g:224;--label-b:198;--label-h:128;--label-s:32;--label-l:81;">needs backport to 3.14</span>
-                <span class="label" style="--label-r:194;--label-g:224;--label-b:198;--label-h:128;--label-s:32;--label-l:81;">needs backport to 3.15</span>
-                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
-              </p><p>Some copyediting:
-
-Sentence case headers
-Add missing header
-Improve wording
-Replace Latin abbreviations
-Add...</p></li>
           <li class="closed">
 
               <p><a href="https://github.com/python/cpython/issues/163624"><span class="octicons" title="newly created; newly closed; closed issue"><span class="octicon star"></span><span class="octicon check"></span><span class="octicon wontdo issue"></span></span><b>urllib.urlopen claims timeout error isn&#39;t wrapped when it&#39;s wrapped in urlerror</b> #163624</a>
@@ -2299,6 +2093,243 @@ The paragraph in question...</p><ul class="comments">
                           <span class="octicon comment" title="comment"></span>
                         
                         <b>picnixz</b>: The call r = h.getresponse() is not protected by the except branch so it&#39;s correct IMO. More...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/143338"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-69912: Document sys.getprofile() behavior with C profilers</b> #143338</a>
+              [heathdutton]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                <span class="label" style="--label-r:156;--label-g:168;--label-b:23;--label-h:64;--label-s:75;--label-l:37;">stale</span>
+                <span class="label" style="--label-r:233;--label-g:150;--label-b:149;--label-h:0;--label-s:65;--label-l:74;">needs backport to 3.13</span>
+                <span class="label" style="--label-r:194;--label-g:224;--label-b:198;--label-h:128;--label-s:32;--label-l:81;">needs backport to 3.14</span>
+                <span class="label" style="--label-r:194;--label-g:224;--label-b:198;--label-h:128;--label-s:32;--label-l:81;">needs backport to 3.15</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>When a C profile function is in effect (such as one installed by cProfile), sys.getprofile() returns the internal...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/143981"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-143963: Add more possible solutions for troubleshooting.</b> #143981</a>
+              [YMnRb]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                <span class="label" style="--label-r:156;--label-g:168;--label-b:23;--label-h:64;--label-s:75;--label-l:37;">stale</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Add more solutions for troubleshooting.
+
+Why is duplicated?
+
+I agree that these tips are specified for one possible...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/135625"><span class="octicons" title="newly closed; closed pull request"><span class="octicon dash"></span><span class="octicon x"></span><span class="octicon closed pull"></span></span><b>gh-135615: Rephrase HTTP status codes overview</b> #135625</a>
+              [sharktide]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting change review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                <span class="label" style="--label-r:156;--label-g:168;--label-b:23;--label-h:64;--label-s:75;--label-l:37;">stale</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>The HTTP module supports status codes that are unregistered/unofficial. Take http status code 418: I&#39;m a teapot Due...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/159178"><span class="octicons" title="newly closed; closed pull request"><span class="octicon dash"></span><span class="octicon x"></span><span class="octicon closed pull"></span></span><b>gh-159177: Correct csv.Sniffer header voting documentation</b> #159178</a>
+              [novalis78]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                <span class="label" style="--label-r:193;--label-g:31;--label-b:50;--label-h:352;--label-s:72;--label-l:43;">DO-NOT-MERGE</span>
+                <span class="label" style="--label-r:161;--label-g:161;--label-b:161;--label-h:0;--label-s:0;--label-l:63;">AI-guidelines-not-met</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Fixes #159177.
+Correct the description of csv.Sniffer.has_header() to distinguish column exclusion from header...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/163627"><span class="octicons" title="newly created; newly merged; merged pull request"><span class="octicon star"></span><span class="octicon check"></span><span class="octicon merged pull"></span></span><b>Improve argparse tutorial examples and wording</b> #163627</a>
+              [hugovk]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip issue</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Some copyediting:
+
+Sentence case headers
+Add missing header
+Improve wording
+Replace Latin abbreviations
+Add...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/163627#pullrequestreview-6335191859" title="12-14 16:49">
+                        <span class="octicon checkcircle" title="reviewed, approved"></span>
+                          
+                        
+                        <b>savannahostrowski</b>: One further wording nit but otherwise, LGTM. Thanks Hugo.</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/python/cpython/pull/163627#discussion_r4916662985" title="12-14 17:04">
+                        
+                          <span class="octicon comment resolved" title="resolved comment"></span>
+                        
+                        <b>savannahostrowski</b>: Suggested change
+      
+    
+    
+      
+          
+            
+            How about we give...</a></p>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/144747"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-109532: clarify send() vs recv() behavior on a broken connection</b> #144747</a>
+              [Gh-Novel]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                <span class="label" style="--label-r:156;--label-g:168;--label-b:23;--label-h:64;--label-s:75;--label-l:37;">stale</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Issue: gh-109532
+
+Summary
+Clarifies how the Socket Programming HOWTO (Doc/howto/sockets.rst) describes send() and...</p></li>
+          <li class="open">
+
+              <p><a href="https://github.com/python/cpython/issues/163689"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>HTTPError should document a way to `close()` tempfiles</b> #163689</a>
+              [jacobtylerwalls]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:14;--label-g:138;--label-b:22;--label-h:123;--label-s:81;--label-l:29;">easy</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Documentation...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7704288078" title="12-14 15:31">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: You should use it as a context manager or call f.close() explicitly (see...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7704707544" title="12-14 15:45">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>jacobtylerwalls</b>: Thanks, I should have worked backwards to the module reference, however, those don&#39;t seem to...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7704875560" title="12-14 15:50">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: Oh, that&#39;s odd!</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7704990422" title="12-14 15:54">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: On macOS, 3.14.10, I don&#39;t have this issue at all. Which Python version are you using and on...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7705151623" title="12-14 16:00">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>jacobtylerwalls</b>: macOS 3.14.11. Just checking, you have -Werror to surface ResourceWarning?
+I also see it on...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7705562326" title="12-14 16:12">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: Oh, no I don&#39;t have the -Werror to surface the warning, I forgot about it. Now I see it indeed.</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7705841194" title="12-14 16:19">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: So after some investigation, I think you just need to call exc.close() after catching the...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7705883089" title="12-14 16:21">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: Note: the problem with the context manager is that the exception fires after the context is...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7705978119" title="12-14 16:24">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>picnixz</b>: @jacobtylerwalls Do you want to send a PR for that docs change? possibly with some cross-ref in...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163689#issuecomment-7709431637" title="12-14 18:22">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>jacobtylerwalls</b>: Great, thanks for getting me an answer. Short answer, yes. (Long answer, I might work on it with...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/163626"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-163569: Document bt alias for where in pdb docs</b> #163626</a>
+              [phalberg]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Summary
+Adds the bt alias for where within the docs, as it previously seemed not to be present within the docs.
+For...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/163626#discussion_r4905890567" title="12-13 19:45">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>phalberg</b>: This format (i.e using |) seems to be present within the longlist docs, but at the same time run...</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/python/cpython/pull/163626#discussion_r4918766659" title="12-14 19:16">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>StanFromIreland</b>: In the rendered docs, it&#39;s styled like an argument:
+
+Please move it to a new line like...</a></p>
+                      
+                    </li>
+                  </ul>
                       
                     </li>
                   </ul>
@@ -2333,6 +2364,183 @@ According...</p><ul class="comments">
 Back in 2023 or 2024, I mentioned in a different issue (need to search for that one) that...</a></p>
                       
                     </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/163637#issuecomment-7715152595" title="12-14 21:54">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>chris-eibl</b>: Back in 2023 or 2024, I mentioned in a different issue
+
+It was #113723 and contains links to...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="open">
+
+              <p><a href="https://github.com/python/cpython/issues/112306"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>What&#39;s new in 3.7 incorrectly states PEP 563 will be default in 3.10</b> #112306</a>
+              [davetapley]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:0;--label-g:82;--label-b:204;--label-h:215;--label-s:100;--label-l:40;">topic-typing</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Documentation
+It was correct at the time, but is a bit confusing now:
+
+PEP 563: Postponed Evaluation of...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/163716"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-112306: Correct the PEP 563 note in What&#39;s New in Python 3.7</b> #163716</a>
+              [jayzuccarelli]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>Update comment to match the latest documentation change.
+I used Claude Code to find this issue and make the...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/163718"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Improve documentation of sys.float_repr_style</b> #163718</a>
+              [skirpichev]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip issue</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                <span class="label" style="--label-r:194;--label-g:224;--label-b:198;--label-h:128;--label-s:32;--label-l:81;">needs backport to 3.14</span>
+                <span class="label" style="--label-r:194;--label-g:224;--label-b:198;--label-h:128;--label-s:32;--label-l:81;">needs backport to 3.15</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>short -&gt; shortest for &#39;short&#39; case;
+specify equivalent (with format builtin) for &#39;legacy&#39; case, see 0923d1d for reference.</p></li>
+          <li class="closed">
+
+              <p><a href="https://github.com/python/cpython/issues/133930"><span class="octicons" title="newly closed; closed issue"><span class="octicon dash"></span><span class="octicon check"></span><span class="octicon closed issue"></span></span><b>urllib.parse - quote/unquote documentation issues</b> #133930</a>
+              [mohmad-null]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>https://docs.python.org/3/library/urllib.parse.html
+
+It&#39;s my understanding that the arguement in the displayed usage...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/python/cpython/issues/133930#issuecomment-7718695816" title="12-15 00:27">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>orsenthil</b>: Given that 1. is being addressed separately (merged), I think, this issue can be closed now.</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/python/cpython/pull/156914"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>doc: Improve C API manual for complex number objects</b> #156914</a>
+              [hpkfft]
+
+              <span class="label" style="--label-r:9;--label-g:252;--label-b:89;--label-h:139;--label-s:97;--label-l:51;">docs</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip issue</span>
+                <span class="label" style="--label-r:251;--label-g:202;--label-b:4;--label-h:48;--label-s:96;--label-l:50;">awaiting review</span>
+                <span class="label" style="--label-r:0;--label-g:0;--label-b:0;--label-h:0;--label-s:0;--label-l:0;">skip news</span>
+                &nbsp;&nbsp; <span class="homerepo">python/cpython</span>
+              </p><p>The actual change is to note that
+&gt;&gt;&gt; (0j)**(0j)
+(1+0j)
+
+The other minor wording changes, I believe, increase...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#pullrequestreview-5108085896" title="09-04 00:41">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>skirpichev</b>: The rest looks ok for me.</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r3929882430" title="09-04 00:41">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>skirpichev</b>: I don&#39;t think that old sentence was wrong or grammatically invalid.  Lets keep it as is.</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r4921327070" title="12-14 22:38">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>serhiy-storchaka</b>: I concur with @skirpichev.</a></p>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r3930100401" title="09-04 02:05">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>skirpichev</b>: Suggested change
+      
+    
+    
+      
+          
+            
+               If *exp* is...</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r4921120932" title="12-14 22:38">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>serhiy-storchaka</b>: I concur with @skirpichev. No need to specify all corner cases. But it is worth to specify the...</a></p>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r4723768004" title="11-27 21:29">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>skirpichev</b>: This looks as a code churn.  The &#34;method&#34; word used as a synonym also in other places, e.g....</a></p>
+                      
+                        <ul class="thread_comment"><li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r4921296784" title="12-14 22:38">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>serhiy-storchaka</b>: Almost all occurrences of &#34;this method&#34; which do not refer to a Python method are in...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#discussion_r4921778765" title="12-14 23:21">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>skirpichev</b>: I suspect &#34;this method&#34; here is just a replicated typo.
+
+Yes, here I followed existing wording...</a></p>
+                      
+                    </li>
+                  </ul>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/python/cpython/pull/156914#issuecomment-7721998567" title="12-15 03:11">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>hpkfft</b>: Would it be OK if I close this PR and let others make the changes they think best?
+For the real...</a></p>
+                      
+                    </li>
                   </ul>
               </li>
           </ul>
@@ -2347,117 +2555,6 @@ Back in 2023 or 2024, I mentioned in a different issue (need to search for that 
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/python/devguide/pull/1957"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>gh-1815: Clarify when to open issues and pull requests</b> #1957</a>
-              [picnixz]
-
-              
-              </p><p>First draft of issue/PR choregraphy while staying a bit vague. I used Opus 5.5 for the text and reading the existing...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4817122263" title="12-06 14:09">
-                        
-                            <span class="octicon eye" title="reviewed"></span>
-                          
-                        
-                        <b>nedbat</b>: Do you mean, &#34;Don&#39;t use automated tools to open pull requests&#34;? I&#39;m not sure why &#34;on new issues&#34;...</a></p>
-                      
-                        <ul class="thread_comment"><li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4826532877" title="12-07 14:11">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>nedbat</b>: I have also seen this dynamic in my repos, and it is terrible.  Elsewhere Hugo has said, &#34;this...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4826593505" title="12-07 14:16">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: In general, I am frustrated by people using agents without reading the devguide but with...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4826892950" title="12-07 14:48">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>hugovk</b>: I&#39;m also frustrated by low quality PRs generated by agents.
-If we can push direct rules into...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4827306424" title="12-07 15:09">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>picnixz</b>: I can also move many instructions about &#34;annoying&#34; things to AGENTS.md and try to make more...</a></p>
-                      
-                    </li>
-                  </ul>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#pullrequestreview-6211536534" title="12-06 16:43">
-                        
-                            <span class="octicon eye" title="reviewed"></span>
-                          
-                        
-                        <b>hugovk</b>: I think some of these are too prescriptive and should have discussion to get consensus...</a></p>
-                      
-                        <ul class="thread_comment"><li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4817546156" title="12-06 16:43">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>hugovk</b>: I&#39;m not sure &#34;automated tools&#34; is strictly relevant here: if it&#39;s worth a PR or not shouldn&#39;t...</a></p>
-                      
-                        <ul class="thread_comment"><li>
-                      <p><a href="https://github.com/python/devguide/pull/1957#discussion_r4827009966" title="12-07 14:48">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>hugovk</b>: Thanks, yeah, we&#39;ve similarly discussed the &#34;triaged&#34; label a few times before and I don&#39;t think...</a></p>
-                      
-                    </li>
-                  </ul>
-                      
-                    </li>
-                  </ul>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="open">
-
-              <p><a href="https://github.com/python/devguide/issues/931"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Improve the &#34;Making Good PRs&#34; section</b> #931</a>
-              [erlend-aasland]
-
-              <span class="label" style="--label-r:0;--label-g:107;--label-b:117;--label-h:185;--label-s:100;--label-l:22;">type-feature</span>
-                <span class="label" style="--label-r:14;--label-g:138;--label-b:22;--label-h:123;--label-s:81;--label-l:29;">good first issue</span>
-                <span class="label" style="--label-r:233;--label-g:150;--label-b:149;--label-h:0;--label-s:65;--label-l:74;">type-bug</span>
-                
-              </p><p>I often see PRs with misleading or vague titles. This is problematic, as the PR titles often end up being the commit...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/python/devguide/issues/931#issuecomment-7475276927" title="12-07 07:41">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>Payal-20-06</b>: Hi! I&#39;ve read #1845 and the earlier discussion, and I&#39;d like to help without duplicating...</a></p>
-                      
-                    </li>
-                  <li>
-                      <p><a href="https://github.com/python/devguide/issues/931#issuecomment-6686600074" title="12-07 17:22">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>santhoshelumalai701-create</b>: Hi! I&#39;m a beginner open-source contributor interested in working on this issue.
-I noticed there...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="">
 
               <p><a href="https://github.com/python/devguide/pull/1993"><span class="octicons" title="newly created; draft pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon draft pull"></span></span><b>Clarify how to choose the retained issue for duplicate bug reports</b> #1993</a>
@@ -2643,13 +2740,61 @@ I&#39;ll leave it for another PR.</a></p>
                     </li>
                   </ul>
               </li>
+          <li class="">
+
+              <p><a href="https://github.com/python/devguide/pull/1999"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Document Argument Clinic&#39;s always_reject_kwargs</b> #1999</a>
+              [cmaloney]
+
+              
+              </p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/python/devguide/pull/1999#discussion_r4908844376" title="12-14 05:51">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>cmaloney</b>: Suggested change
+      
+    
+    
+      
+          
+            
+            Some objects, such...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/python/devguide/pull/2000"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Add OS tabs for &#39;Compile and build&#39;</b> #2000</a>
+              [hugovk]
+
+              
+              </p><p>Right now, &#34;Compile and build&#34; has subsections for:
+
+Unix [for both Linux and...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/devguide/pull/2001"><span class="octicons" title="newly created; draft pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon draft pull"></span></span><b>Document how to benchmark CPython changes</b> #2001</a>
+              [picnixz]
+
+              
+              </p><p>So this is the rules I&#39;ve followed for the past years when it comes to benchmarking. I&#39;m opening it as a draft for...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/python/devguide/pull/2002"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>remove obsolete run tests script reference</b> #2002</a>
+              [tonghuaroot]
+
+              
+              </p><p>the script was removed in python cpython pull request 110156.</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-13 22:35 by
+  created at 2026-12-15 03:12 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
