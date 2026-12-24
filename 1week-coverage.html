@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One week
    — 
-  Activity since 2026-12-16</title>
+  Activity since 2026-12-17</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,37 +208,18 @@
 
 <h1>One week
    — 
-  Activity since 2026-12-16</h1>
+  Activity since 2026-12-17</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-16T11%3A12%3A13&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-17T11%3A11%3A54&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2451"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: report uncovered outer branch when taken branch is excluded</b> #2451</a>
-              [udayraj1238]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #1505.
-Problem
-When an outer branch statement has a possible exit into an excluded block (# pragma: no cover)...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2451#issuecomment-7779709393" title="12-16 17:28">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>3more102</b>: I checked the opposite-direction case using coverage run --branch and coverage json under Python...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/1303"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>Coverage 6.2, coverage.exceptions.DataError no such table: file</b> #1303</a>
@@ -360,13 +341,66 @@ a non-ASCII...</a></p>
               </p><p>Fixes #2072.
 What was broken
 With relative_files = true, coverage combine could collapse nested source files into...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2318"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Empty files shouldn&#39;t fail --fail-under in the html, json, lcov, and xml reports</b> #2318</a>
+              [Rodrigo-Palma]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>With only empty files to report, coverage report --fail-under=50 passes, but the other reports fail:
+$ touch...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2441"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t deadlock when a signal handler re-enters SysMonitor #2437</b> #2441</a>
+              [gaogaotiantian]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2437.
+SysMonitor.start() and stop() hold SysMonitor.lock while running Python bytecode. A Python signal...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2461"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Stop retaining untraced code objects in sysmon core</b> #2461</a>
+              [JoseFernandoMunguiaZertuche]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Summary
+Only store code objects and CodeInfo entries for code that is actually traced. Untraced dynamically compiled...</p></li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2462"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>`coverage combine` silently accepts an empty data file left by a process killed while saving</b> #2462</a>
+              [dsfaccini]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>This issue was posted by Claude Code using claude-opus-5-6 on behalf of David.
+
+pydantic-ai runs its tests under...</p></li>
+          <li class="open">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/issues/2463"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>sysmon core: byte-to-line maps use hundreds of MB with branch coverage</b> #2463</a>
+              [dsfaccini]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>This issue was posted by Claude Code using claude-opus-5-6 on behalf of David.
+
+Describe the bug
+With branch...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2464"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>perf: store sysmon&#39;s byte-to-line maps in arrays</b> #2464</a>
+              [dsfaccini]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>This pull request was posted by Claude Code using claude-opus-5-5 on behalf of David.
+
+Closes #2463.
+The sysmon core...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-23 11:12 by
+  created at 2026-12-24 11:11 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
