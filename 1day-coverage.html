@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One day
    — 
-  Activity since 2026-12-24</title>
+  Activity since 2026-12-25</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,92 +208,64 @@
 
 <h1>One day
    — 
-  Activity since 2026-12-24</h1>
+  Activity since 2026-12-25</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-24T11%3A21%3A07&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-25T10%3A50%3A17&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="open">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/issues/2421"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>sysmon core keeps every started code object alive, including untraced ones</b> #2421</a>
-              [adam-zovos]
-
-              <span class="label" style="--label-r:187;--label-g:170;--label-b:255;--label-h:252;--label-s:99;--label-l:83;">question</span>
-                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Describe the bug
-With the sysmon core, SysMonitor.code_objects keeps every code object that starts, including ones...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/issues/2421#issuecomment-8038977481" title="12-24 16:09">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>nedbat</b>: The difference here seems minimal. Maybe I&#39;m missing something. What is the real-world problem...</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2422"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Avoid retaining untraced code objects in sysmon</b> #2422</a>
-              [itisrmk]
-
-              <span class="label" style="--label-r:187;--label-g:170;--label-b:255;--label-h:252;--label-s:99;--label-l:83;">question</span>
-                <span class="label" style="--label-r:217;--label-g:63;--label-b:11;--label-h:15;--label-s:90;--label-l:44;">missing-coverage-ok</span>
-                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2421.
-The sysmon core keeps strong references to code objects to preserve their identities. Untraced code...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2422#issuecomment-8039074838" title="12-24 16:13">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>nedbat</b>: I&#39;ve asked on #2421, but I&#39;ll ask here too: what is the real-world problem this solves?</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2465"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: make `omit` and `include` patterns absolute for subprocesses</b> #2465</a>
-              [nikakhalatiani]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>With patch = subprocess, relative omit and include patterns are read relative to the subprocess&#39;s own directory. So...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2442"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Preserve existing reports when generation fails</b> #2442</a>
-              [JOEL-JOSEPH-KB]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>If JSON, XML, or LCOV report generation raises, such as when the current run has no data, the shared reporter can...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2467"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: make file names in the XML report stable when sources are nested</b> #2467</a>
-              [cemaliplt]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>The XML report can name the same file differently each time it is written, even from the same data file. This...</p></li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2466"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: say when a combined data file has no data</b> #2466</a>
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2466"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: say when a combined data file has no data</b> #2466</a>
               [thesimranjeet]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
               </p><p>coverage combine reads every parallel data file and counts each one it can read as combined, even when the file...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2474"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t add an extra line to the HTML report for some multi-line strings</b> #2474</a>
+              [sadiqkhzn]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>In the HTML report, some multi-line strings add an extra line. Every line after that is shown one line down, next to...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2475"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t keep untraced code objects alive in the sysmon core</b> #2475</a>
+              [Jelly-RayTian]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2421. With the sysmon core, SysMonitor appended every code object that started executing to code_objects and...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2235"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Add Coverage.clear_data()</b> #2235</a>
+              [pctablet505]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Closes #2139
+Tools such as fuzzers that repeatedly start and stop one Coverage instance currently have to call...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2235#issuecomment-8084682078" title="12-26 04:37">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>pctablet505</b>: @hafizahmedzia Yes, disk-backed use is intended. In d600113d, clear_data() reuses the existing...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-25 11:21 by
+  created at 2026-12-26 10:50 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
