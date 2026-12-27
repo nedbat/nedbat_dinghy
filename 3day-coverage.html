@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>Three days
    — 
-  Activity since 2026-12-23</title>
+  Activity since 2026-12-24</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,27 +208,18 @@
 
 <h1>Three days
    — 
-  Activity since 2026-12-23</h1>
+  Activity since 2026-12-24</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-23T10%3A50%3A17&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-24T10%3A57%3A52&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="open">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/issues/2462"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>`coverage combine` silently accepts an empty data file left by a process killed while saving</b> #2462</a>
-              [dsfaccini]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>This issue was posted by Claude Code using claude-opus-5-6 on behalf of David.
-
-pydantic-ai runs its tests under...</p></li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2421"><span class="octicons" title="issue"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>sysmon core keeps every started code object alive, including untraced ones</b> #2421</a>
@@ -291,13 +282,6 @@ The sysmon core keeps strong references to code objects to preserve their identi
               </p><p>The XML report can name the same file differently each time it is written, even from the same data file. This...</p></li>
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2466"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: say when a combined data file has no data</b> #2466</a>
-              [thesimranjeet]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>coverage combine reads every parallel data file and counts each one it can read as combined, even when the file...</p></li>
-          <li class="">
-
               <p><a href="https://github.com/coveragepy/coveragepy/pull/2474"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t add an extra line to the HTML report for some multi-line strings</b> #2474</a>
               [sadiqkhzn]
 
@@ -328,13 +312,45 @@ Tools such as fuzzers that repeatedly start and stop one Coverage instance curre
                     </li>
                   </ul>
               </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2466"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: say when a combined data file has no data</b> #2466</a>
+              [thesimranjeet]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>coverage combine reads every parallel data file and counts each one it can read as combined, even when the file...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2466#issuecomment-8104153584" title="12-26 21:52">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>boudyai</b>: Moving data.update(new_data, map_path=map_path) inside if new_data.measured_files(): at...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2466#issuecomment-8113889781" title="12-27 06:30">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>thesimranjeet</b>: Good catch, and you&#39;re right: I had moved the update() inside the branch and that broke exactly...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2477"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t borrow a running frame&#39;s disposition in the C tracer</b> #2477</a>
+              [pylaterreur]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>I found this while testing lxml. The threaded test test_concurrent_proxy_release from lxml/lxml#685, run on its own...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-26 10:50 by
+  created at 2026-12-27 10:57 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
