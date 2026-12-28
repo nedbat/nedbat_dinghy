@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One week
    — 
-  Activity since 2026-12-20</title>
+  Activity since 2026-12-21</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,63 +208,18 @@
 
 <h1>One week
    — 
-  Activity since 2026-12-20</h1>
+  Activity since 2026-12-21</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-20T10%3A57%3A52&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-21T12%3A49%3A53&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
       
         <ul class="entries">
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2454"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix negated character classes in file patterns</b> #2454</a>
-              [vinod-codes]
-
-              <span class="label" style="--label-r:187;--label-g:170;--label-b:255;--label-h:252;--label-s:99;--label-l:83;">question</span>
-                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>File patterns are documented as following common shell syntax, but a character class was passed through to the regex...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2454#issuecomment-7910167090" title="12-21 11:13">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>nedbat</b>: Can you explain where in your project you needed to use [!a] syntax?</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2457"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Fix: regenerate deleted HTML report pages</b> #2457</a>
-              [vinod-codes]
-
-              <span class="label" style="--label-r:187;--label-g:170;--label-b:255;--label-h:252;--label-s:99;--label-l:83;">question</span>
-                &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>deleted one per-file page from htmlcov keeping status.json; coverage html did not regenerate it though index links...</p><ul class="comments">
-                  <li>
-                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2457#issuecomment-7909266969" title="12-21 10:35">
-                        
-                          <span class="octicon comment" title="comment"></span>
-                        
-                        <b>nedbat</b>: Why did you delete one html page?</a></p>
-                      
-                    </li>
-                  </ul>
-              </li>
-          <li class="">
-
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2459"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix(files): anchor implicit relative path mapping rules</b> #2459</a>
-              [JoseFernandoMunguiaZertuche]
-
-              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Fixes #2072.
-What was broken
-With relative_files = true, coverage combine could collapse nested source files into...</p></li>
           <li class="open">
 
               <p><a href="https://github.com/coveragepy/coveragepy/issues/2462"><span class="octicons" title="newly created; issue"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon issue"></span></span><b>`coverage combine` silently accepts an empty data file left by a process killed while saving</b> #2462</a>
@@ -389,22 +344,68 @@ Tools such as fuzzers that repeatedly start and stop one Coverage instance curre
                         <b>thesimranjeet</b>: Good catch, and you&#39;re right: I had moved the update() inside the branch and that broke exactly...</a></p>
                       
                     </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2466#pullrequestreview-6522856628" title="12-27 17:53">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>belsopky</b>: Verified the behavior change:
+
+Readable but empty data files (e.g. killed while saving) were...</a></p>
+                      
+                    </li>
                   </ul>
               </li>
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2477"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: don&#39;t borrow a running frame&#39;s disposition in the C tracer</b> #2477</a>
-              [pylaterreur]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2479"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: start a new data file if ours was removed while in use</b> #2479</a>
+              [SpiliosDimakopoulos]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>I found this while testing lxml. The threaded test test_concurrent_proxy_release from lxml/lxml#685, run on its own...</p></li>
+              </p><p>Refs #1303.
+I could reproduce the &#34;no such table: context&#34; error with h11 at python-hyper/h11@db194cfc, the project...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2480"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>test: count only our own files in the multiline map cache test</b> #2480</a>
+              [SpiliosDimakopoulos]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>test_each_file_computed_at_most_once failed with assert 4 == 2 in the 3.16t Windows job of #2479 (run 52185560484),...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2459"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix(files): anchor implicit relative path mapping rules</b> #2459</a>
+              [JoseFernandoMunguiaZertuche]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #2072.
+What was broken
+With relative_files = true, coverage combine could collapse nested source files into...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2459#issuecomment-8140366795" title="12-28 05:32">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>JoseFernandoMunguiaZertuche</b>: Rebased the two commits onto current main (no conflicts). tests/test_files.py: 238 passed, 2 skipped.</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2481"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>feat: support paths relative to the config file with $COVERAGE_CONFIG_DIR</b> #2481</a>
+              [runchar]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>Fixes #914, fixes #1093
+pytest-django passes two paths through tox so subprocesses find the same sources and data...</p></li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-27 10:57 by
+  created at 2026-12-28 12:49 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
