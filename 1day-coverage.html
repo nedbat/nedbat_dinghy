@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
   <title>One day
    — 
-  Activity since 2026-12-28</title>
+  Activity since 2026-12-29</title>
   <link rel="icon" href="https://raw.githubusercontent.com/primer/octicons/main/icons/comment-discussion-24.svg" type="image/svg+xml">
   <style>
   body {
@@ -208,13 +208,13 @@
 
 <h1>One day
    — 
-  Activity since 2026-12-28</h1>
+  Activity since 2026-12-29</h1>
 
 
 
 <ul class="repos">
   <li>
-      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-28T12%3A01%3A42&amp;type=issues">Coverage.py</a></span>
+      <p><span class="reponame" id="coveragepy"><a href="https://github.com/search?q=repo%3Acoveragepy%2Fcoveragepy+state%3Aopen+updated%3A%3E2026-12-29T11%3A35%3A36&amp;type=issues">Coverage.py</a></span>
       search items
       
       </p>
@@ -222,18 +222,101 @@
         <ul class="entries">
           <li class="">
 
-              <p><a href="https://github.com/coveragepy/coveragepy/pull/2482"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>add get_percentage API</b> #2482</a>
-              [Ayisha-Mohammed]
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2438"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: allow patch=subprocess via set_option without a config file</b> #2438</a>
+              [TranHoaiPhu]
 
               &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
-              </p><p>Adds a public Coverage.get_percentage() method that returns the overall coverage percentage as a float without...</p></li>
+              </p><p>_patch_subprocess in coverage/patch.py still asserted config.config_file is not None, left over from before...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2465"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>fix: make `omit` and `include` patterns absolute for subprocesses</b> #2465</a>
+              [nikakhalatiani]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>With patch = subprocess, relative omit and include patterns are read relative to the subprocess&#39;s own directory. So...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2465#issuecomment-8195443060" title="12-29 18:21">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>nikakhalatiani</b>: #2481 closed the issue, but this one is still needed: plain relative omit and include patterns...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2485"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Add CoverWhy to reporting helpers</b> #2485</a>
+              [shoubhitroy-create]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>The downstream project CoverWhy addresses the report-interpretation question of whether a higher coverage percentage...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2484"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Make the HTML report keyboard help toggle focusable</b> #2484</a>
+              [tot19]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>This addresses the keyboard help icon in #1053. The report hid its checkbox with display: none, so Tab skipped the...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2484#issuecomment-8193000432" title="12-29 16:54">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>tot19</b>: Could a maintainer rerun the failed jobs for d9dbf00? The Ubuntu 3.14 job reported an unclosed...</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2484#discussion_r5093636786" title="12-30 02:39">
+                        
+                            <span class="octicon eye" title="reviewed"></span>
+                          
+                        
+                        <b>nedbat</b>: Can you write this test in tests.js instead, to keep it with the other JS tests?</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2487"><span class="octicons" title="newly created; pull request"><span class="octicon star"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>Expose coverage status on HTML line numbers for screen readers</b> #2487</a>
+              [tot19]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>This addresses the line information request in #1053. The line links in a pytest report announce just the number, so...</p></li>
+          <li class="">
+
+              <p><a href="https://github.com/coveragepy/coveragepy/pull/2480"><span class="octicons" title="pull request"><span class="octicon dash"></span><span class="octicon dash"></span><span class="octicon pull"></span></span><b>test: count only our own files in the multiline map cache test</b> #2480</a>
+              [SpiliosDimakopoulos]
+
+              &nbsp;&nbsp; <span class="homerepo">coveragepy/coveragepy</span>
+              </p><p>test_each_file_computed_at_most_once failed with assert 4 == 2 in the 3.16t Windows job of #2479 (run 52185560484),...</p><ul class="comments">
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2480#issuecomment-8203373272" title="12-29 23:28">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>nedbat</b>: Why is this a flaky test?</a></p>
+                      
+                    </li>
+                  <li>
+                      <p><a href="https://github.com/coveragepy/coveragepy/pull/2480#issuecomment-8208776624" title="12-30 03:34">
+                        
+                          <span class="octicon comment" title="comment"></span>
+                        
+                        <b>SpiliosDimakopoulos</b>: Because the result depends on which tests ran earlier in the same xdist worker.
+With...</a></p>
+                      
+                    </li>
+                  </ul>
+              </li>
           </ul>
       
     </li>
   </ul>
 
 <p class="footer">
-  created at 2026-12-29 12:01 by
+  created at 2026-12-30 11:35 by
   <a href="https://pypi.org/project/dinghy/1.4.1">
     dinghy
     <span class="dinghy_version">1.4.1</span></a>.
